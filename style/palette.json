@@ -1,0 +1,43 @@
+{
+  "name": "BBVA Blue Corporate Clean",
+  "created": "2026-12-27",
+  "colors": {
+    "navy": "#072146",
+    "blue": "#1464A5",
+    "cyan": "#2DCCCD",
+    "white": "#FFFFFF",
+    "muted_text": "#D4E4F7",
+    "overlay_bg": [7, 33, 70, 224],
+    "overlay_accent_bg": [20, 100, 165, 230],
+    "overlay_border": [45, 204, 205, 160]
+  },
+  "typography": {
+    "font_families": ["Helvetica Neue", "Arial", "Inter", "sans-serif"],
+    "weights": {
+      "title": 700,
+      "subtitle": 600,
+      "body": 400
+    }
+  },
+  "safe_margins": {
+    "horizontal": {
+      "left_pct": 0.05,
+      "right_pct": 0.05,
+      "top_pct": 0.05,
+      "bottom_pct": 0.06
+    },
+    "vertical_9_16": {
+      "left_pct": 0.06,
+      "right_pct": 0.15,
+      "top_pct": 0.12,
+      "bottom_pct": 0.20
+    }
+  },
+  "audio": {
+    "voice_target_lufs": -16,
+    "voice_peak_db": -3,
+    "music_bed_db": -21,
+    "music_fade_in_sec": 0.5,
+    "music_fade_out_sec": 2.0
+  }
+}
